@@ -1,0 +1,223 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    font-family: "Epunda Slab", serif;
+    font-size: 16px;
+    line-height: 1.625;
+    color: #262E02;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 32px;
+    line-height: 1.25;
+}
+
+h3, h4 {
+    font-size: 24px;
+    line-height: 1.33;
+}
+
+h5 {
+    font-size: 18px;
+    line-height: 1.44;
+}
+
+/* HERO section */
+
+.hero-section {
+    max-width: 1200px;
+    height: 600px;
+    margin: 20px auto 0;
+    padding: 20px;
+    background: url("../images/Gabiano-hero.jpg") no-repeat center 40% / cover; 
+    border-radius: 20px 20px 0 0;
+}
+
+.hero-title {
+    background-color: #496140;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+    box-shadow: 3px 4px 5px 0px rgba(0, 0, 0, 0.38);
+    text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.4);
+}
+
+.hero-subtitle {
+    width: 810px;
+    margin: 415px auto 0;
+    background-color: #6F9362;
+    color: #fff;
+    text-align: center;
+    box-shadow: 8px 8px 24px 0px rgba(66, 68, 90, 1);
+    text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.4); 
+}
+
+.hero-name {
+    text-transform: uppercase;
+}
+
+/* MAIN content */
+
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #edece8;
+} 
+
+.title-cities {
+    margin-top: 0;
+    padding: 80px 0 20px;
+    text-align: center;
+}
+
+.cities-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.city-container {
+    display: flex;
+    margin: 15px 20px; 
+    padding: 28px;
+    box-shadow: 0px 1px 2px 0px rgba(60, 64, 67, 0.3),
+    0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+    border-radius: 4px;
+    background-color: #f6f6f4;
+}
+
+.cities-container img {
+    border: 6px ridge #32a1ce;
+    transition: all .7s;
+}
+
+.cities-container img:hover {
+    border: 6px ridge #0f6f94;
+    scale: 1.02;
+}
+
+.city-img-left {
+    border-radius: 95px 155px 148px 103px / 48px 95px 130px 203px;
+}
+
+.city-img-left:hover {
+    border-radius: 155px 95px 103px 148px / 95px 48px 203px 130px;
+}
+
+.city-img-right {
+    border-radius: 155px 95px 103px 148px / 95px 48px 203px 130px;
+}
+
+.city-img-right:hover {
+    border-radius: 95px 155px 148px 103px / 48px 95px 130px 203px;
+}
+
+.city-title {
+    margin-bottom: 10px;
+}
+
+.city-text {
+    padding: 10px 30px;
+}
+
+.city-description {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.city-link a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #262E02;
+}
+
+/* CARD section */
+
+.section-card {
+    max-width: 1200px;
+    height: 600px;
+    margin: 0 auto;
+    padding: 80px;
+    background-color: #edece8;
+}
+
+.card-container {
+    background-color: #fff;
+    width: 700px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    column-gap: 50px;
+    border: 0.5px solid rgb(29, 27, 27);
+    padding: 24px 40px 24px 40px;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+    border-radius: 4px;
+    transition: all 0.4s;
+}
+
+.card-container:hover{
+    scale: 1.01;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.card-text {
+    width: 310px;
+    border-right: 2px solid grey;
+    padding: 30px 20px 0 0;
+}
+
+.card-description {
+    text-align:start;
+}
+
+.card-subtitle {
+    margin: 30px 0 16px;
+}
+
+.card-gif {
+    width: 100px;
+    display: block;
+    margin: 20px auto;
+}
+
+.card-box-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img {
+    width: 290px;
+    margin-bottom: 40px;
+}
+
+/* FOOTER section */
+
+.footer {
+    background-color: #edece8;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.text-caption {
+    text-align: center;
+}
+
+.text-caption a {
+    text-decoration: none;
+    font-weight: 600;
+    color: inherit;
+}
+
+
